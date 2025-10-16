@@ -1,0 +1,24 @@
+GET  http://localhost:5017/DiceRoll?sides=6&count=1
+
+### Establish a session
+GET  http://localhost:5017/sse
+
+### Connect to the session using a dummy client to get the capabilities
+POST http://localhost:5017/message?sessionId=JERUFvHbH7LbINozGOYEdA
+Content-Type: application/json
+
+{
+    "method": "tools/list",
+    "params": {
+        "protocolVersion": "2024-11-05",
+        "capabilities": {},
+        "clientInfo": {
+            "name": "MyDummyClient",
+            "version": "1.0.0.0"
+        }
+    },
+    "id": 1,
+    "jsonrpc": "2.0"
+}
+
+###
